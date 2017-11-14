@@ -8,7 +8,7 @@ https://docs.google.com/spreadsheets/d/16QdmpaDqMaOAx6C6tMZBGmCLHUu3Dr0BiIBgdKXR
 ### Projets
 Crowsourcing platform pour associer des Gifs à des Émotions: http://www.gif.gf/  
 Le voyage http://jamesbridle.com/works/a-ship-adrift  
-La nature, le vivant, le travial de max cooper: https://www.youtube.com/watch?v=_7wKjTf_RlI  
+La nature, le vivant, le travail autour de max cooper: https://www.youtube.com/watch?v=_7wKjTf_RlI  
 
 ### Veilles / News  
 http://www.creativeapplications.net/  
