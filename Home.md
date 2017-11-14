@@ -1,9 +1,14 @@
 ## Welcome to the objet-multimedia wiki!
 
-_Publier / Visualiser / Construire / Co-Construire / Multiplier / Programmer / Détourner_
+_Publier / Visualiser / Construire / Co-Construire / Multiplier / Programmer / Détourner / Simuler_
 
 Notes d'intentions des étudiants dispo sur  
 https://docs.google.com/spreadsheets/d/16QdmpaDqMaOAx6C6tMZBGmCLHUu3Dr0BiIBgdKXRmEA/edit#gid=1744675092
+
+### Projets
+Crowsourcing platform pour associer des Gifs à des Émotions: http://www.gif.gf/  
+Le voyage http://jamesbridle.com/works/a-ship-adrift  
+La nature, le vivant, le travial de max cooper: https://www.youtube.com/watch?v=_7wKjTf_RlI  
 
 ### Veilles / News  
 http://www.creativeapplications.net/  
