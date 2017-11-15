@@ -16,7 +16,6 @@ https://www.technologyreview.com/
 
 
 ### Revues:  
-http://www.creativeapplications.net/  
 http://www.revue-backoffice.com/  
 http://strabic.fr/  
 
